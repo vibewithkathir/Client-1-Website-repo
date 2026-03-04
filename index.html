@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Right Strike Martial Arts Club - Shito-Ryu Karate training in Bangalore. Building confidence, discipline, and character through traditional martial arts.">
+    <title>Right Strike Martial Arts Club | Shito-Ryu Karate in Bangalore</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Preload Bebas Neue font for loading screen to prevent font flash -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=block" as="style">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=block"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="loading">
+    <!-- Loading Screen with Video Background -->
+    <div id="loading-screen" class="loading-screen" aria-label="Loading website">
+        <!-- Background Video -->
+        <video id="loading-video" class="loading-video" autoplay muted playsinline preload="auto"
+            disablePictureInPicture controlsList="nodownload nofullscreen noremoteplayback">
+            <source src="./assets/loading-video.mp4" type="video/mp4">
+            <!-- Fallback: Video not supported or failed to load -->
+        </video>
+
+        <!-- Overlay Text -->
+        <div class="loading-text-overlay">
+            <span class="loading-logo">Right Strike</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <!-- Left Side: Logo & Brand -->
+            <div class="nav-brand">
+                <img src="./assets/logo.jpg" alt="Right Strike Logo" class="brand-logo">
+                <span class="brand-name">Right Strike Martial Arts Club</span>
+            </div>
+
+            <!-- Right Side: Navigation & Icons -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="#about" class="nav-link">About Us ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#about">Club Description</a></li>
+                        <li><a href="#founders">Founders & Coaches</a></li>
+                        <li><a href="#why-choose">Why Right Strike</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#programs" class="nav-link">Programs ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#programs" onclick="openModal('foundation'); return false;">Foundation
+                                Program</a>
+                        </li>
+                        <li><a href="#programs" onclick="openModal('development'); return false;">Development
+                                Program</a></li>
+                        <li><a href="#programs" onclick="openModal('mastery'); return false;">Mastery Program</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link" onclick="return false;">Certificates ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#" onclick="openCertificateModal('2025-2026'); return false;">2025-2026</a>
+                        </li>
+                        <li><a href="#" onclick="openCertificateModal('2026-2027'); return false;">2026-2027</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="nav-icons">
+                    <a href="mailto:rightstrikemartialartsclub@gmail.com" class="nav-icon-link"
+                        aria-label="Email Us">✉️</a>
+                    <a href="tel:+919019072938" class="nav-icon-link" aria-label="Call Us">📞</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Circular Overlay -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <img src="./assets/images/hero-bg.png" alt="Dojo Interior">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="hero-welcome">Welcome to</p>
+                <h1 class="hero-title">Right Strike Martial Arts Club</h1>
+                <p class="hero-subtitle">Train. Sweat. Conquer.</p>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About/Instructor Section -->
+    <section class="about-instructor" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Right Strike Martial Arts Club</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Club Description -->
+            <div class="club-description text-center" style="max-width: 800px; margin: 0 auto 3rem auto;">
+                <p class="instructor-bio js-fill" style="font-size: 1.2rem; margin-bottom: 1.5rem;">
+                    <span>Right Strike Martial Arts Club offers authentic martial arts training that builds confidence,
+                        discipline, and a strong sense of community.</span>
+                </p>
+                <p class="instructor-bio js-fill">
+                    <span>Our approach blends traditional Shito‑Ryu principles with modern coaching methods, ensuring
+                        safety, personal growth, and a supportive environment for every student.</span>
+                </p>
+            </div>
+
+            <!-- Club Feature Image with Effects -->
+            <div class="club-feature-image-wrapper" data-aos="fade-up">
+                <img src="./assets/images/hero-bg.png" alt="Right Strike Dojo" class="club-feature-image">
+            </div>
+
+            <!-- Founder & Coaches Section -->
+            <div class="section-header" id="founders" style="margin-top: 5rem; margin-bottom: 3rem;">
+                <h3 class="section-title" style="font-size: 2rem;">Founder & Coaches</h3>
+                <div class="title-underline" style="width: 40px; opacity: 0.7;"></div>
+            </div>
+
+            <div class="instructor-container">
+                <div class="instructor-image">
+                    <img src="./assets/images/instructor.png" alt="Neeraj - Founder & Coach"
+                        class="instructor-portrait">
+                </div>
+                <div class="instructor-info">
+                    <h2>Neeraj</h2>
+                    <p class="instructor-title">Founder & Coach</p>
+                    <ul class="credentials-list">
+                        <li class="credential-item">
+                            <span class="credential-icon">🥋</span>
+                            Shito-Ryu Karate Specialist
+                        </li>
+                        <li class="credential-item">
+                            <span class="credential-icon">🎯</span>
+                            Focus on Child Development & Fitness
+                        </li>
+                        <li class="credential-item">
+                            <span class="credential-icon">🛡️</span>
+                            Traditional Discipline with Modern Methods
+                        </li>
+                        <li class="credential-item">
+                            <span class="credential-icon">💪</span>
+                            Building Confidence Through Martial Arts
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Philosophy Section -->
+    <section class="why-choose section-padding" id="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose <span class="section-title-accent">Right Strike</span></h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Where tradition meets modern training excellence</p>
+            </div>
+            <div class="bento-grid">
+                <!-- Featured Hero Card - Traditional Discipline -->
+                <div class="bento-card bento-large" data-aos="fade-up" data-aos-delay="0">
+                    <div class="bento-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M32 8L28 20H36L32 8Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <rect x="20" y="20" width="24" height="28" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M26 20V48M38 20V48M20 34H44" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                            <path d="M32 48L28 56H36L32 48Z" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="bento-title">Traditional Discipline</h3>
+                    <p class="bento-description">Authentic Shito-Ryu Karate is more than just a sport; it is a way of
+                        life rooted in deep respect and tradition. We teach students the value of self-control,
+                        punctuality, and etiquette from day one. By adhering to time-honored dojo kun, practitioners
+                        learn to master their impulses and approach challenges with a calm, focused mind. This
+                        disciplined mindset extends beyond the dojo, helping students excel in academics, careers, and
+                        personal relationships.</p>
+                </div>
+
+                <!-- Self-Defense - Medium -->
+                <div class="bento-card bento-medium" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bento-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M32 12L12 20V32C12 44 20 52 32 56C44 52 52 44 52 32V20L32 12Z"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M32 24V40M26 32H38" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="bento-title">Self-Defense Skills</h3>
+                    <p class="bento-description">Our curriculum is designed to equip students with practical, real-world
+                        self-defense techniques that work. You will learn how to assess threats, de-escalate volatile
+                        situations, and effectively protect yourself and your loved ones. We emphasize awareness and
+                        avoidance as the first lines of defense. Through consistent practice, students develop the
+                        muscle memory and reflexes needed to stay safe in an unpredictable world.</p>
+                </div>
+
+                <!-- Fitness & Strength - Medium -->
+                <div class="bento-card bento-medium" data-aos="fade-up" data-aos-delay="150">
+                    <div class="bento-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 32H20M44 32H52M20 24V40M44 24V40M20 32H44M28 20V44M36 20V44"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="12" cy="32" r="4" stroke="currentColor" stroke-width="2" />
+                            <circle cx="52" cy="32" r="4" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="bento-title">Fitness & Strength</h3>
+                    <p class="bento-description">Karate is a full-body workout that transforms your physical health. Our
+                        rigorous training sessions improve cardiovascular endurance, muscular strength, and flexibility
+                        through dynamic movements. You will develop explosive power, agility, and core stability
+                        essential for overall athleticism. Whether you are looking to lose weight, tone muscles, or
+                        simply stay active, our structured program provides a fun and challenging alternative to the
+                        gym.</p>
+                </div>
+
+                <!-- Confidence Building - Medium -->
+                <div class="bento-card bento-medium" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bento-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="20" stroke="currentColor" stroke-width="2" />
+                            <circle cx="32" cy="32" r="12" stroke="currentColor" stroke-width="2" />
+                            <circle cx="32" cy="32" r="4" fill="currentColor" />
+                            <path
+                                d="M32 12V8M32 56V52M52 32H56M8 32H12M45.5 18.5L48.5 15.5M15.5 48.5L18.5 45.5M45.5 45.5L48.5 48.5M15.5 15.5L18.5 18.5"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="bento-title">Confidence Building</h3>
+                    <p class="bento-description">There is no greater feeling than mastering a technique that once seemed
+                        impossible. At Right Strike, every small victory—from earning a new belt to perfecting a
+                        kata—builds a brick in the foundation of your self-esteem. We encourage students to step out of
+                        their comfort zones and perform under pressure. This growing sense of competence empowers
+                        individuals to tackle life's obstacles with a "can-do" attitude.</p>
+                </div>
+
+                <!-- Character Development - Medium -->
+                <div class="bento-card bento-medium" data-aos="fade-up" data-aos-delay="250">
+                    <div class="bento-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M32 12C32 12 24 16 24 24C24 28 26 32 32 36C38 32 40 28 40 24C40 16 32 12 32 12Z"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M32 36V52M28 52H36M20 44C20 44 24 40 32 40C40 40 44 44 44 44" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="bento-title">Character Development</h3>
+                    <p class="bento-description">We believe that a true martial artist is defined by their character.
+                        Our program focuses on cultivating essential virtues such as perseverance, integrity, and
+                        humility. Students learn to set ambitious goals and work tirelessly to achieve them,
+                        understanding that failure is merely a stepping stone to success. By fostering a spirit of
+                        resilience and empathy, we shape well-rounded individuals who are compassionate leaders.</p>
+                </div>
+
+                <!-- Safe Environment - Full Width -->
+                <div class="bento-card bento-full" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bento-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="20" r="8" stroke="currentColor" stroke-width="2" />
+                            <path d="M20 52V44C20 38 24 34 32 34C40 34 44 38 44 44V52" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="18" cy="24" r="6" stroke="currentColor" stroke-width="2" />
+                            <circle cx="46" cy="24" r="6" stroke="currentColor" stroke-width="2" />
+                            <path d="M12 52V46C12 42 14 38 18 38M52 52V46C52 42 50 38 46 38" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="bento-title">Safe Environment</h3>
+                    <p class="bento-description">Your safety is our top priority. We provide a clean, spacious, and
+                        fully equipped dojo where students can train without fear of injury or judgment. Our certified
+                        instructors are experts in injury prevention and age-appropriate training methods, ensuring that
+                        every drill is conducted with the utmost care. We foster a supportive, non-toxic atmosphere
+                        where bullying is strictly prohibited and every student is a valued member of our karate family.
+                    </p>
+                </div>
+            </div>
+
+            <!-- CTA Button -->
+            <div class="philosophy-cta" data-aos="fade-up" data-aos-delay="400">
+                <a href="#contact" class="btn btn-primary">Start Your Journey Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs section-padding" id="programs">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Training <span class="section-title-accent">Programs</span></h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Age-appropriate Shito-Ryu Karate programs designed to develop
+                    discipline, fitness, and confidence</p>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <img src="./assets/images/kids-training.png" alt="Kids Karate Training" class="program-image">
+                    <div class="program-badge">Beginners</div>
+                    <h3 class="program-title">Foundation Program</h3>
+                    <p class="program-description">Introduction to Shito-Ryu Karate fundamentals, building
+                        coordination, discipline, and basic techniques.</p>
+                    <ul class="program-features">
+                        <li>Basic stances and movements</li>
+                        <li>Coordination and balance training</li>
+                        <li>Introduction to kata (forms)</li>
+                        <li>Discipline and focus development</li>
+                        <li>Safe, structured learning environment</li>
+                    </ul>
+                    <button class="btn btn-outline open-modal-btn" data-program="foundation">Learn More</button>
+                </div>
+                <div class="program-card">
+                    <img src="./assets/images/teen-training.png" alt="Advanced Karate Training" class="program-image">
+                    <div class="program-badge">Intermediate</div>
+                    <h3 class="program-title">Development Program</h3>
+                    <p class="program-description">Building on fundamentals with advanced techniques, fitness
+                        training, and character development.</p>
+                    <ul class="program-features">
+                        <li>Advanced kata and kumite (sparring)</li>
+                        <li>Strength and conditioning</li>
+                        <li>Self-defense applications</li>
+                        <li>Belt progression system</li>
+                        <li>Leadership and discipline</li>
+                    </ul>
+                    <button class="btn btn-outline open-modal-btn" data-program="development">Learn More</button>
+                </div>
+                <div class="program-card">
+                    <img src="./assets/images/teen-training.png" alt="Advanced Training" class="program-image">
+                    <div class="program-badge">Advanced</div>
+                    <h3 class="program-title">Mastery Program</h3>
+                    <p class="program-description">Intensive training for dedicated students pursuing technical
+                        excellence and competitive skills.</p>
+                    <ul class="program-features">
+                        <li>Advanced Shito-Ryu techniques</li>
+                        <li>Competition preparation (optional)</li>
+                        <li>Advanced self-defense training</li>
+                        <li>Mentorship opportunities</li>
+                        <li>Black belt pathway</li>
+                    </ul>
+                    <button class="btn btn-outline open-modal-btn" data-program="mastery">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get <span class="section-title-accent">Started</span></h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Book a free trial class and experience Shito-Ryu Karate training</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>Contact Information</h3>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <div class="contact-label">Phone</div>
+                                <div class="contact-value">+91 90190 72938</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-details">
+                                <div class="contact-label">Email</div>
+                                <div class="contact-value">rightstrikemartialartsclub@gmail.com</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">👤</div>
+                            <div class="contact-details">
+                                <div class="contact-label">Contact Person</div>
+                                <div class="contact-value">Neeraj (Founder & Coach)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm" action="https://formspree.io/f/mzddzkqa" method="POST">
+                        <h3>Trial Class Enquiry</h3>
+                        <div class="form-group">
+                            <label for="parentName" class="form-label">Your Name *</label>
+                            <input type="text" id="parentName" name="parentName" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="childName" class="form-label">Child's Name (if applicable)</label>
+                            <input type="text" id="childName" name="childName" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="childAge" class="form-label">Age</label>
+                            <input type="number" id="childAge" name="childAge" min="5" max="50" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message/Questions</label>
+                            <textarea id="message" name="message" class="form-textarea"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Submit Enquiry</button>
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Right Strike Martial Arts Club</h4>
+                    <p>Train. Sweat. Conquer.</p>
+                    <p>Shito-Ryu Karate in Bangalore</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Bangalore, Karnataka</p>
+                    <p>+91 90190 72938</p>
+                    <p>rightstrikemartialartsclub@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Right Strike Martial Arts Club. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP for Scroll Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+    <!-- Program Details Modal -->
+    <div id="programModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modalTitle" class="modal-title">Program Title</h2>
+            <div id="modalBody" class="modal-body">
+                <!-- Content will be injected here -->
+            </div>
+            <div class="modal-footer">
+                <a href="#contact" class="btn btn-primary close-modal-trigger">Book a Trial</a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
